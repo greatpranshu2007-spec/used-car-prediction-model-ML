@@ -4,7 +4,7 @@ import pandas as pd
 import joblib
 
 # Load trained ML pipeline
-model = joblib.load("car_price_model.pkl")
+model = joblib.load("car_price_model.pkl(1)")
 
 # Page configuration
 st.set_page_config(
